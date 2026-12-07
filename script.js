@@ -155,6 +155,11 @@ videos = {
         title: "VÍDEO 3 - Preenchendo o Modelo de Negócios Canvas",
         hasPoster: true
     },
+    "pagamento1": {
+        url: "8139GMVseeU",
+        title: "Vídeo 1",
+        hasPoster: false
+    },
     "pagamento2": {
         url: "1E50jQ1KCVM",
         title: "Vídeo 2 - Meios de pagamentos digitais",
@@ -173,6 +178,11 @@ videos = {
     "trafego1": {
         url: "ZvxpolmN3EE",
         title: "Vídeo 1 - Tráfego Pago no Instagram",
+        hasPoster: true
+    },
+    "trafego3": {
+        url: "dVTm17ggYuo",
+        title: "Vídeo 3",
         hasPoster: true
     },
     "tiktok": {
