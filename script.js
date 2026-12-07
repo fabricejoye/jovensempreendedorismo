@@ -183,7 +183,7 @@ videos = {
     "trafego3": {
         url: "dVTm17ggYuo",
         title: "Vídeo 3",
-        hasPoster: true
+        hasPoster: false
     },
     "tiktok": {
         url: "xaUwbqcU7NM",
