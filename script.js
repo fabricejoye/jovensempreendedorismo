@@ -50,6 +50,11 @@ videos = {
         title: "VÍDEO 1 - Como funciona o dropshipping (parte 1 - teórica)?",
         hasPoster: true
     },
+    "dropshipping2": {
+        url: "ie03d8YBRcU",
+        title: "VÍDEO 2 - Dropshipping na prática",
+        hasPoster: false
+    },
     "encapsulado01": {
         url: "zLL4PpS4g_c",
         title: "Vídeo 1 - O que é e como funciona o marketing de afiliados encapsulados?",
@@ -58,11 +63,6 @@ videos = {
     "encapsulado02": {
         url: "PHLQvH0zx34",
         title: "Vídeo 2 - Como se cadastrar na plataforma MONETIZZE como afiliado de encapsulados?",
-        hasPoster: false
-    },
-    "encapsulado03": {
-        url: "BvYjhHn1vCE",
-        title: "Vídeo 3 - Como se cadastrar na plataforma HOTMART como afiliado de encapsulados?",
         hasPoster: false
     },
     "facebook1": {
@@ -100,10 +100,20 @@ videos = {
         title: "Vídeo 1 - Como criar um perfil para atuar como Digital Influencer?",
         hasPoster: true
     },
+    "influencer2": {
+        url: "CXp-5u6pjZk",
+        title: "Vídeo 2 - Conhecendo o papel do Digital Influencer",
+        hasPoster: false
+    },
     "infoproduto1": {
         url: "aqaRytfybTw",
         title: "Vídeo 1 - O que é e como funciona o marketing de afiliados para infoprodutos?",
         hasPoster: true
+    },
+    "infoproduto2": {
+        url: "BvYjhHn1vCE",
+        title: "Vídeo 2 - Como se cadastrar na plataforma HOTMART?",
+        hasPoster: false
     },
     "infoproduto3": {
         url: "WGNZTBjAtlo",
@@ -113,6 +123,16 @@ videos = {
     "instagram1": {
         url: "lkOhduU13O4",
         title: "Vídeo 1: Como criar um perfil atrativo para vendas no Instagram?",
+        hasPoster: false
+    },
+    "marketing1": {
+        url: "QrOpWj9aQVQ",
+        title: "Vídeo 1 - O que é valor do produto ou serviço?",
+        hasPoster: false
+    },
+    "marketing2": {
+        url: "kh5Zx2QgK_0",
+        title: "Vídeo 2 - Conceito de Marketing e os 4 Ps de Marketing",
         hasPoster: false
     },
     "marketing3": {
@@ -157,7 +177,7 @@ videos = {
     },
     "pagamento1": {
         url: "8139GMVseeU",
-        title: "Vídeo 1",
+        title: "Vídeo 1 - Formas de pagamentos digitais",
         hasPoster: false
     },
     "pagamento2": {
@@ -165,14 +185,49 @@ videos = {
         title: "Vídeo 2 - Meios de pagamentos digitais",
         hasPoster: false
     },
+    "persona1": {
+        url: "5ybdZdIa4fc",
+        title: "Vídeo 1 - O que é Persona?",
+        hasPoster: false
+    },
+    "persona2": {
+        url: "UG1eOFsG9ig",
+        title: "Vídeo 2 - Criando uma Persona - parte 1",
+        hasPoster: false
+    },
+    "persona3": {
+        url: "rubmATXfyY8",
+        title: "Vídeo 3 - Criando uma Persona - parte 2",
+        hasPoster: false
+    },
+    "persona4": {
+        url: "1IjWg_au6QU",
+        title: "Vídeo 4 - Criando uma Persona - parte 3",
+        hasPoster: false
+    },
     "plr1": {
         url: "aZlUOSsyVmQ",
         title: "Vídeo 1 - PLR",
         hasPoster: true
     },
+    "plr2": {
+        url: "PtM2v0b42Mk",
+        title: "Vídeo 2 - PLR na prática",
+        hasPoster: false
+    },
+    "socialmedia1": {
+        url: "Zoyi901dMQw",
+        title: "Vídeo 1 - O que é social media?",
+        hasPoster: false
+    },
     "socialmedia2": {
+        url: "Zoyi901dMQw",
+        title: "Vídeo 2 - Funções do social media: planejamento",
+        hasPoster: false
+    },
+    "socialmedia3": {
         url: "e2Ux0PhD5Mg",
-        title: "Vídeo 2 - Criação de conteúdo",
+        title: "Vídeo 3 - Criação de conteúdo",
         hasPoster: false
     },
     "trafego1": {
