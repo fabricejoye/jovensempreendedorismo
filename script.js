@@ -216,7 +216,7 @@ videos = {
         hasPoster: false
     },
     "socialmedia1": {
-        url: "Zoyi901dMQw",
+        url: "E0V-eJuApL4",
         title: "Vídeo 1 - O que é social media?",
         hasPoster: false
     },
