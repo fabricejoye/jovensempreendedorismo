@@ -10,10 +10,18 @@ h1 {
     margin: 20px auto;
 }
 
+.video-wrapper.paisagem {
+    max-width: 800px;
+}
+
 .video-wrapper .video-player {
     position: relative; 
     width: 100%; 
-    padding-top: 177.5%; /* 16:9 aspect ratio */
+    padding-top: 177.5%; /* Portrait aspect ratio */
+}
+
+.video-wrapper.paisagem .video-player {
+    padding-top: 56.25%; /* 16:9 aspect ratio */
 }
 
 .poster, iframe {
